@@ -103,7 +103,6 @@ GitHub Actions builds a debug APK for ARMv7 (armeabi-v7a). Open Actions, select 
 
 ## Device target
 
-- Xiaomi Redmi A2+ (Android 13 / API 33)
-- ARMv7 (armeabi-v7a)
+
 - Phone hotspot with laptop connected directly
 - No internet connection required for local viewing
