@@ -106,3 +106,8 @@ GitHub Actions builds a debug APK for ARMv7 (armeabi-v7a). Open Actions, select 
 
 - Phone hotspot with laptop connected directly
 - No internet connection required for local viewing
+
+
+## Build status
+
+The current implementation milestone is a foreground CameraX recorder writing one-minute MP4 files into app-private storage. Device performance and recording continuity still require on-device testing.
