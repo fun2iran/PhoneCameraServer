@@ -96,7 +96,7 @@ public class MainActivity extends Activity {
             item.setText(f.getName() + "  |  " + (f.length() / 1024) + " KB");
             item.setOnClickListener(v -> {
                 Intent view = new Intent(Intent.ACTION_VIEW);
-                view.setDataAndType(android.net.Uri.fromFile(f), "video/mp4");
+                view.setDataAndType(androidx.core.content.FileProvider.getUriForFile(this, "com.fun2iran.phonecameraserver.files", f), "video/mp4");
                 view.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                 try { startActivity(view); }
                 catch (Exception e) { Toast.makeText(this, "پخش‌کننده‌ای پیدا نشد.", Toast.LENGTH_SHORT).show(); }
